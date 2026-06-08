@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-Education
+<!-- Education
 ======
 * Ph.D in Version Control Theory, GitHub University, 2018 (expected)
 * M.S. in Jekyll, GitHub University, 2014
@@ -61,4 +61,13 @@ Teaching
   
 Service and leadership
 ======
-* Currently signed in to 43 different slack teams
+* Currently signed in to 43 different slack teams -->
+
+<iframe
+  src="{{ base_path }}/files/shufeng-yin-cv.pdf"
+  width="100%"
+  height="900px"
+  style="border: none;">
+</iframe>
+
+[Download CV PDF]({{ base_path }}/files/shufeng-yin-cv.pdf)
