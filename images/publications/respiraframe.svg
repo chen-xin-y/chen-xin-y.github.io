@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">RespiraFrame EIT glasses thumbnail</title>
+  <desc id="desc">A stylized glasses frame with impedance electrodes and respiratory waveforms.</desc>
+  <rect width="640" height="480" fill="#f5f8f7"/>
+  <path d="M136 250c12-74 62-116 138-116 56 0 92 26 114 72h-44c-18-22-42-34-72-34-54 0-88 30-100 78z" fill="#dfe8ed" stroke="#70828d" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M504 250c-12-74-62-116-138-116-56 0-92 26-114 72h44c18-22 42-34 72-34 54 0 88 30 100 78z" fill="#dfe8ed" stroke="#70828d" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M276 206c28 20 60 20 88 0" fill="none" stroke="#70828d" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="174" cy="230" r="13" fill="#4f8f7a"/>
+  <circle cx="218" cy="186" r="13" fill="#4f8f7a"/>
+  <circle cx="466" cy="230" r="13" fill="#4f8f7a"/>
+  <circle cx="422" cy="186" r="13" fill="#4f8f7a"/>
+  <path d="M100 344c40-52 80-52 120 0s80 52 120 0 80-52 120 0 80 52 120 0" fill="none" stroke="#ef8d7d" stroke-width="10" stroke-linecap="round"/>
+  <path d="M120 388c38-28 72-28 110 0s72 28 110 0 72-28 110 0 72 28 110 0" fill="none" stroke="#f2c14e" stroke-width="8" stroke-linecap="round"/>
+  <rect x="252" y="70" width="136" height="50" rx="12" fill="#e9f1ed" stroke="#cbd8d0" stroke-width="4"/>
+  <text x="320" y="104" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#365746">EIT</text>
+</svg>

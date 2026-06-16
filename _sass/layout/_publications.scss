@@ -1,0 +1,112 @@
+.publication-list {
+  margin: 1.75rem 0 2.5rem;
+}
+
+.publication-list__heading {
+  margin: 0 0 1.5rem;
+  color: #365746;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.publication-card {
+  display: grid;
+  grid-template-columns: minmax(160px, 220px) minmax(0, 1fr);
+  gap: 1.35rem;
+  align-items: start;
+  margin: 0 0 2rem;
+}
+
+.publication-card__thumb {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: 1px solid #d7e0ea;
+  border-radius: 12px;
+  background: #f4f7f8;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+}
+
+.publication-card__thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.publication-card__venue {
+  margin: 0 0 0.45rem;
+  color: #5f6b7a;
+  font-size: 0.98rem;
+  font-style: italic;
+  line-height: 1.3;
+}
+
+.publication-card__title {
+  margin: 0 0 0.5rem;
+  color: #16202d;
+  font-size: 1.1rem;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.publication-card__authors {
+  margin: 0 0 0.6rem;
+  color: #5f6b7a;
+  font-size: 0.94rem;
+  line-height: 1.55;
+}
+
+.publication-card__me {
+  display: inline-block;
+  padding: 0.02rem 0.26rem;
+  border-radius: 4px;
+  background: #e9f1ed;
+  color: #15202b;
+}
+
+.publication-card__note {
+  margin: 0 0 0.75rem;
+  color: #5f6b7a;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.publication-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.publication-card__pill {
+  display: inline-flex;
+  min-height: 2rem;
+  align-items: center;
+  border: 1px solid #d6e0ea;
+  border-radius: 999px;
+  padding: 0.28rem 0.8rem;
+  background: #fff;
+  color: #365746;
+  font-size: 0.78rem;
+  font-weight: 800;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.publication-card__pill--muted {
+  background: #f8fafb;
+  color: #5f6b7a;
+}
+
+@media (max-width: 600px) {
+  .publication-card {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+  }
+
+  .publication-card__thumb {
+    max-width: 320px;
+  }
+}

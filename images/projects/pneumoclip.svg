@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">PneumoCLIP chest X-ray model thumbnail</title>
+  <desc id="desc">A stylized chest X-ray and anomaly heatmap for pneumothorax detection.</desc>
+  <rect width="640" height="480" fill="#f5f7f8"/>
+  <rect x="74" y="54" width="274" height="372" rx="18" fill="#17202b"/>
+  <path d="M210 118c-58 40-84 104-78 190 4 54 30 82 72 84 30-58 42-118 36-180-4-40-14-72-30-94z" fill="#dbe6ee" opacity=".88"/>
+  <path d="M224 118c58 40 84 104 78 190-4 54-30 82-72 84-30-58-42-118-36-180 4-40 14-72 30-94z" fill="#dbe6ee" opacity=".88"/>
+  <path d="M216 116v280" stroke="#8798a6" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="278" cy="220" r="44" fill="#ef8d7d" opacity=".68"/>
+  <circle cx="278" cy="220" r="18" fill="#f2c14e" opacity=".85"/>
+  <rect x="386" y="88" width="184" height="46" rx="10" fill="#e9f1ed"/>
+  <text x="478" y="120" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#365746">CXR-CLIP</text>
+  <path d="M394 188h160M394 232h128M394 276h144" stroke="#70828d" stroke-width="12" stroke-linecap="round"/>
+  <path d="M398 354c36-34 72-34 108 0s72 34 108 0" fill="none" stroke="#4f8f7a" stroke-width="9" stroke-linecap="round"/>
+</svg>
