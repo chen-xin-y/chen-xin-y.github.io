@@ -6,4 +6,10 @@ services:
     ports: [ 4000:4000 ]
     user: 1000:1000
     environment: [ JEKYLL_ENV=docker ]
-    command: jekyll serve -H 0.0.0.0 -w --config _config.yml,_config_docker.yml
+    command:
+      - sh
+      - -c
+      - |
+        jekyll build --config _config.yml,_config_docker.yml || exit $?
+        jekyll build --watch --config _config.yml,_config_docker.yml &
+        exec python3 scripts/serve_site.py --directory _site --port 4000

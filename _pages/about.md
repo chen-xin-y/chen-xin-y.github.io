@@ -73,7 +73,7 @@ Research Interests
 
   <article class="publication-card">
     <div class="publication-card__thumb">
-      <img src="/images/publications/sound-location.svg" alt="Stylized microphone array for sound source localization">
+      <img src="/images/publications/sound-location.png" alt="Stylized microphone array for sound source localization">
     </div>
     <div class="publication-card__body">
       <p class="publication-card__venue">Chinese Journal of Electron Devices 2025</p>
