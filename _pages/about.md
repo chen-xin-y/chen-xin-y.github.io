@@ -9,7 +9,7 @@ redirect_from:
 
 I am a research assistant in the Sensing, Intelligence and eXperience Lab at the University of Michigan, advised by Prof. Junyi Zhu. My work focuses on wearable and ambient sensing systems for health monitoring, with interests in electrical impedance tomography, vibration-based physiological sensing, embedded systems, and multimodal intelligent interfaces.
 
-I received my M.S. in Electrical and Computer Engineering from the University of Michigan, Ann Arbor, and my B.E. in Measurement Control Technology and Instruments from Soochow University, where I ranked first in my major.
+I received my M.S. in Electrical and Computer Engineering from the University of Michigan, Ann Arbor, and my B.E. in Measurement Control Technology and Instruments from Soochow University.
 
 Research Interests
 ======

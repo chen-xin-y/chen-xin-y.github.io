@@ -3,10 +3,9 @@
    ========================================================================== */
 
 .masthead {
-  position: fixed;
+  position: static;
   background: var(--global-bg-color);
   height: fit-content;
-  top: 0;
   width: 100%;
 
   -webkit-animation: intro 0.3s both;
