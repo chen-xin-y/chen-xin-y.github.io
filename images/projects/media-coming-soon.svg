@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Media coming soon</title>
+  <desc id="desc">Placeholder indicating that project images and videos are not yet available.</desc>
+  <rect width="800" height="600" fill="#f4f7f8"/>
+  <rect x="154" y="108" width="492" height="304" rx="18" fill="#ffffff" stroke="#cbd8d0" stroke-width="6"/>
+  <rect x="184" y="138" width="432" height="244" rx="10" fill="#e9f1ed"/>
+  <circle cx="274" cy="214" r="34" fill="#f2c14e"/>
+  <path d="M196 354 316 254l74 66 76-84 138 118z" fill="#8fb7aa"/>
+  <circle cx="522" cy="238" r="58" fill="#365746" opacity=".92"/>
+  <path d="m504 207 54 31-54 31z" fill="#ffffff"/>
+  <path d="M328 440h144" stroke="#365746" stroke-width="10" stroke-linecap="round"/>
+  <text x="400" y="494" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#365746">Media coming soon</text>
+  <text x="400" y="534" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#667482">Images and video are being prepared</text>
+</svg>
