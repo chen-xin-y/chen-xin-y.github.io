@@ -7,9 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I am a research assistant in the Sensing, Intelligence and eXperience Lab at the University of Michigan, advised by Prof. Junyi Zhu. My work focuses on wearable and ambient sensing systems for health monitoring, with interests in electrical impedance tomography, vibration-based physiological sensing, embedded systems, and multimodal intelligent interfaces.
+I am a research assistant in the <a class="about-text-link" href="https://sixlab-eecs.com/">Sensing, Intelligence and eXperience Lab</a> at the <a class="about-text-link" href="https://umich.edu/">University of Michigan</a>, advised by <a class="about-text-link" href="https://www.junyizhu.com/"> Prof. Junyi Zhu</a>. My work focuses on wearable and ambient sensing systems for health monitoring, with interests in electrical impedance tomography, vibration-based physiological sensing, embedded systems, and multimodal intelligent interfaces.
 
-I received my M.S. in Electrical and Computer Engineering from the University of Michigan, Ann Arbor, and my B.E. in Measurement Control Technology and Instruments from Soochow University.
+I received my M.S. in <a class="about-text-link" href="https://ece.engin.umich.edu/">Electrical and Computer Engineering</a> from the <a class="about-text-link" href="https://umich.edu/">University of Michigan, Ann Arbor</a>, and my B.E. in Measurement Control Technology and Instruments from <a class="about-text-link" href="https://eng.suda.edu.cn/">Soochow University</a>.
 
 Research Interests
 ======
@@ -33,7 +33,7 @@ Research Interests
       <p class="publication-card__authors">Jiale Zhang*, <span class="publication-card__me">Shufeng Yin*</span>, Lingxiao Yang, Amanda Xia, Kaiyi Guo, Yuyan Wu, Daniel Vena, Pei Zhang, Yiyue Luo, Junyi Zhu</p>
       <!-- <p class="publication-card__note">* = equal contribution</p> -->
       <div class="publication-card__actions">
-        <span class="publication-card__pill publication-card__pill--muted">Submitted</span>
+        <!-- <span class="publication-card__pill publication-card__pill--muted">Submitted</span> -->
         <span class="publication-card__pill publication-card__pill--muted">Under Revision</span>
       </div>
     </div>
@@ -49,7 +49,7 @@ Research Interests
       <p class="publication-card__authors">Kaiyi Guo*, <span class="publication-card__me">Shufeng Yin*</span>, Jiale Zhang, Yizhe Shen, Junyi Zhu</p>
       <!-- <p class="publication-card__note">* = equal contribution</p> -->
       <div class="publication-card__actions">
-        <span class="publication-card__pill publication-card__pill--muted">Submitted</span>
+        <!-- <span class="publication-card__pill publication-card__pill--muted">Submitted</span> -->
         <span class="publication-card__pill publication-card__pill--muted">Under Revision</span>
       </div>
     </div>
@@ -65,7 +65,7 @@ Research Interests
       <p class="publication-card__authors">Jiale Zhang, <span class="publication-card__me">Shufeng Yin*</span>, Lingxiao Yang*, Jisu Yim, Kaiyi Guo, Yuxuan Miao, Daniel Vena, Pei Zhang, Yiyue Luo, Junyi Zhu</p>
       <!-- <p class="publication-card__note">* = equal contribution</p> -->
       <div class="publication-card__actions">
-        <span class="publication-card__pill publication-card__pill--muted">Submitted</span>
+        <!-- <span class="publication-card__pill publication-card__pill--muted">Submitted</span> -->
         <span class="publication-card__pill publication-card__pill--muted">Major Revision</span>
       </div>
     </div>
@@ -80,7 +80,8 @@ Research Interests
       <h3 class="publication-card__title">Research on Sound Source Location Based on Transient Double Time Series Trigger Method</h3>
       <p class="publication-card__authors">Junwen Si, Housen Zhu, <span class="publication-card__me">Shufeng Yin</span>, Zihan Yang, Peigeng Lai, Yuanhao Cheng, Di Wu</p>
       <div class="publication-card__actions">
-        <span class="publication-card__pill publication-card__pill--muted">Journal Article</span>
+        <a class="publication-card__pill" href="/files/publications/Research%20on%20Sound%20Source%20Location%20Based%20on%20Transient%20Double%20Time%20Series%20Trigger%20Method.pdf" target="_blank" rel="noopener">PDF</a>
+        <!-- <span class="publication-card__pill publication-card__pill--muted">Journal Article</span> -->
       </div>
     </div>
   </article>

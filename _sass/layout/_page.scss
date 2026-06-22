@@ -49,6 +49,20 @@
 }
 
 .page__content {
+  .about-text-link {
+    color: var(--global-text-color);
+    text-decoration-color: var(--global-text-color-light);
+
+    &:visited {
+      color: var(--global-text-color);
+    }
+
+    &:hover {
+      color: var(--global-text-color);
+      text-decoration-color: var(--global-text-color);
+    }
+  }
+
 
   h2 {
     padding-bottom: 0.5em;

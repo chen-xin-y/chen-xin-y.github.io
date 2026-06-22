@@ -8,7 +8,7 @@ author_profile: true
 <section class="project-gallery" id="interesting-projects">
   <a class="project-gallery__card" href="#eitboard">
     <div class="project-gallery__thumb">
-      <img src="/images/projects/media-coming-soon.svg" alt="Stylized chest X-ray anomaly detection interface">
+      <img src="/images/projects/EITBoard.png" alt="Stylized chest X-ray anomaly detection interface">
     </div>
     <div class="project-gallery__body">
       <p class="project-gallery__eyebrow">Hardware Design</p>
@@ -94,7 +94,7 @@ author_profile: true
       <div class="project-carousel" aria-label="EITBoard media gallery">
         <div class="project-carousel__track">
           <div class="project-carousel__slide is-active">
-            <img src="/images/projects/media-coming-soon.svg" alt="Media coming soon">
+            <img src="/images/projects/EITBoard.png" alt="Media coming soon">
           </div>
         </div>
         <button class="project-carousel__control project-carousel__control--prev" type="button" aria-label="Previous media">&#8249;</button>
@@ -109,6 +109,13 @@ author_profile: true
           <h2 class="project-detail__title">EITBoard Design</h2>
         </div>
         <a class="project-detail__close" href="#interesting-projects">Close</a>
+      </div>
+      <p class="project-detail__text">This project develops a series of custom electrical impedance tomography (EIT) acquisition boards for high-speed, reconfigurable, and multimodal physiological sensing. The v1 board is built around the AD5941 analog front end and a Teensy 4.0 microcontroller. Two MAX14661 analog multiplexers allow each excitation and measurement terminal to be dynamically connected to any of 16 electrode pins, supporting flexible measurement configurations. The system performs high-precision impedance acquisition at a sampling rate of up to 900 Hz.</p>
+      <p class="project-detail__text">The v2 board replaces the Teensy 4.0 with an ESP32-S3, enabling wireless data transmission over Wi-Fi and improving support for multimodal sensing. Seven additional pins are exposed for connecting a vibration pickup unit (VPU). By leveraging FreeRTOS and the ESP32-S3’s dual-core architecture, the board simultaneously performs impedance measurements at 900 Hz and acquires VPU signals at 96 kHz, while maintaining synchronized data collection across the two sensing modalities.</p>
+      <p class="project-detail__text">The v3 board extends the previous design with four-wire EIT measurement, separating current injection and voltage sensing paths to reduce the influence of electrode and contact impedance. It also provides eight expansion interfaces for connecting external sensors and peripherals, making the platform more adaptable to different wearable and physiological sensing applications.</p>
+      <div class="publication-card__actions">
+        <span class="publication-card__pill publication-card__pill--muted">Electrical Impedance Tomography</span>
+        <span class="publication-card__pill publication-card__pill--muted">2025-2026</span>
       </div>
     </div>
   </div>
