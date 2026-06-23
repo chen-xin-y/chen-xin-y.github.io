@@ -58,7 +58,7 @@ author_profile: true
 
   <a class="project-gallery__card" href="#SoundSourceLocation">
     <div class="project-gallery__thumb">
-      <img src="/images/projects/media-coming-soon.svg" alt="Media coming soon">
+      <img src="/images/projects/SoundSourceLocation-device.jpg" alt="Media coming soon">
     </div>
     <div class="project-gallery__body">
       <p class="project-gallery__eyebrow">Embedded System</p>
@@ -283,8 +283,16 @@ author_profile: true
       <div class="project-carousel" aria-label="Sound source location media gallery">
         <div class="project-carousel__track">
           <div class="project-carousel__slide is-active">
-            <img src="/images/projects/media-coming-soon.svg" alt="Media coming soon">
+            <video controls playsinline preload="metadata" poster="/images/projects/SoundSourceLocation-device.jpg" src="/files/projects/SoundSourceLocation.mp4?v=4">
+              Your browser does not support the video element.
+            </video>
           </div>
+          <div class="project-carousel__slide is-active">
+            <img src="/images/projects/SoundSourceLocation-device.jpg" alt="Media coming soon">
+          </div>
+          <!-- <div class="project-carousel__slide is-active">
+            <img src="/images/projects/SoundSourceLocation-plot.png" alt="Media coming soon">
+          </div> -->
         </div>
         <button class="project-carousel__control project-carousel__control--prev" type="button" aria-label="Previous media">&#8249;</button>
         <button class="project-carousel__control project-carousel__control--next" type="button" aria-label="Next media">&#8250;</button>
