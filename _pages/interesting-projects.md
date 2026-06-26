@@ -58,9 +58,10 @@ redirect_from:
     </div>
   </a>
 
-  <a class="project-gallery__card" href="#SoundSourceLocation">
+  <a class="project-gallery__card project-gallery__card--has-video" href="#SoundSourceLocation">
     <div class="project-gallery__thumb">
       <img src="/images/projects/SoundSourceLocation-device.jpg" alt="Media coming soon">
+      <span class="project-gallery__play-label">Includes video</span>
     </div>
     <div class="project-gallery__body">
       <p class="project-gallery__eyebrow">Embedded System</p>
@@ -68,9 +69,10 @@ redirect_from:
     </div>
   </a>
 
-  <a class="project-gallery__card" href="#ReuleauxTriangle">
+  <a class="project-gallery__card project-gallery__card--has-video" href="#ReuleauxTriangle">
     <div class="project-gallery__thumb">
       <img src="/images/projects/ReuleauxTriangle.png" alt="Stylized desktop interface operated by a multimodal GUI agent">
+      <span class="project-gallery__play-label">Includes video</span>
     </div>
     <div class="project-gallery__body">
       <p class="project-gallery__eyebrow">Embedded System</p>
@@ -78,9 +80,10 @@ redirect_from:
     </div>
   </a>
 
-  <a class="project-gallery__card" href="#Two-Wheeled_Remote-Control_Car">
+  <a class="project-gallery__card project-gallery__card--has-video" href="#Two-Wheeled_Remote-Control_Car">
     <div class="project-gallery__thumb">
       <img src="/images/projects/Two-Wheeled_Remote-Control_Car.png" alt="Stylized desktop interface operated by a multimodal GUI agent">
+      <span class="project-gallery__play-label">Includes video</span>
     </div>
     <div class="project-gallery__body">
       <p class="project-gallery__eyebrow">Embedded System</p>
@@ -401,6 +404,8 @@ redirect_from:
 
 <script>
   document.addEventListener("DOMContentLoaded", function () {
+    var projectScrollPosition = null;
+
     document.querySelectorAll(".project-carousel").forEach(function (carousel) {
       var slides = Array.from(carousel.querySelectorAll(".project-carousel__slide"));
       var previousButton = carousel.querySelector(".project-carousel__control--prev");
@@ -408,6 +413,21 @@ redirect_from:
       var dotsContainer = carousel.querySelector(".project-carousel__dots");
       var currentIndex = 0;
       var touchStartX = 0;
+
+      function playMuted(video) {
+        video.muted = true;
+        video.defaultMuted = true;
+        video.playsInline = true;
+
+        if (video.readyState === 0 || video.error) {
+          video.load();
+        }
+
+        var playAttempt = video.play();
+        if (playAttempt && typeof playAttempt.catch === "function") {
+          playAttempt.catch(function () {});
+        }
+      }
 
       if (slides.length <= 1) {
         carousel.classList.add("is-single");
@@ -434,7 +454,9 @@ redirect_from:
 
           slide.querySelectorAll("video").forEach(function (video) {
             if (isActive) {
-              if (video.readyState === 0 || video.error) {
+              if (slide.closest(".project-detail").classList.contains("is-open")) {
+                playMuted(video);
+              } else if (video.readyState === 0 || video.error) {
                 video.load();
               }
             } else {
@@ -481,12 +503,19 @@ redirect_from:
 
     function updateProjectVideos() {
       document.querySelectorAll(".project-detail video").forEach(function (video) {
-        var isActive = video.closest(".project-detail").matches(":target");
+        var isActive = video.closest(".project-detail").classList.contains("is-open");
         var isVisibleSlide = video.closest(".project-carousel__slide").classList.contains("is-active");
 
         if (isActive && isVisibleSlide) {
+          video.muted = true;
+          video.defaultMuted = true;
+          video.playsInline = true;
           if (video.readyState === 0 || video.error) {
             video.load();
+          }
+          var playAttempt = video.play();
+          if (playAttempt && typeof playAttempt.catch === "function") {
+            playAttempt.catch(function () {});
           }
         } else {
           video.pause();
@@ -494,9 +523,127 @@ redirect_from:
       });
     }
 
-    window.addEventListener("hashchange", updateProjectVideos);
+    function restoreProjectScroll() {
+      if (projectScrollPosition === null) {
+        return;
+      }
+
+      requestAnimationFrame(function () {
+        window.scrollTo(0, projectScrollPosition);
+        requestAnimationFrame(function () {
+          window.scrollTo(0, projectScrollPosition);
+        });
+      });
+    }
+
+    function lockProjectPage() {
+      if (document.body.style.position === "fixed") {
+        return;
+      }
+
+      document.body.style.position = "fixed";
+      document.body.style.top = "-" + projectScrollPosition + "px";
+      document.body.style.left = "0";
+      document.body.style.right = "0";
+      document.body.style.width = "100%";
+    }
+
+    function unlockProjectPage() {
+      if (document.body.style.position !== "fixed") {
+        return;
+      }
+
+      document.body.style.position = "";
+      document.body.style.top = "";
+      document.body.style.left = "";
+      document.body.style.right = "";
+      document.body.style.width = "";
+      restoreProjectScroll();
+    }
+
+    function showProjectDetail(hash, shouldStoreScroll, shouldUpdateHistory) {
+      var detail = document.getElementById(hash.replace("#", ""));
+      if (!detail) {
+        return;
+      }
+
+      if (shouldStoreScroll !== false) {
+        projectScrollPosition = window.scrollY;
+      } else if (projectScrollPosition === null) {
+        projectScrollPosition = window.scrollY;
+      }
+
+      lockProjectPage();
+
+      document.querySelectorAll(".project-detail.is-open").forEach(function (openDetail) {
+        openDetail.classList.remove("is-open");
+      });
+      detail.classList.add("is-open");
+
+      if (shouldUpdateHistory !== false) {
+        history.pushState(null, "", hash);
+      }
+
+      updateProjectVideos();
+    }
+
+    function closeProjectDetail() {
+      if (projectScrollPosition === null) {
+        projectScrollPosition = window.scrollY;
+      }
+
+      history.pushState(null, "", window.location.pathname + window.location.search);
+      document.querySelectorAll(".project-detail.is-open").forEach(function (detail) {
+        detail.classList.remove("is-open");
+      });
+      updateProjectVideos();
+      unlockProjectPage();
+    }
+
+    document.querySelectorAll(".project-gallery__card[href^='#']").forEach(function (card) {
+      card.addEventListener("click", function (event) {
+        var targetId = card.getAttribute("href").slice(1);
+        if (!document.getElementById(targetId)) {
+          return;
+        }
+
+        event.preventDefault();
+        showProjectDetail("#" + targetId, true, true);
+      });
+    });
+
+    document.querySelectorAll(".project-detail__close").forEach(function (closeButton) {
+      closeButton.addEventListener("click", function (event) {
+        event.preventDefault();
+        closeProjectDetail();
+      });
+    });
+
+    function syncProjectDetailFromHash() {
+      if (window.location.hash && document.getElementById(window.location.hash.slice(1))) {
+        showProjectDetail(window.location.hash, false, false);
+      } else {
+        document.querySelectorAll(".project-detail.is-open").forEach(function (detail) {
+          detail.classList.remove("is-open");
+        });
+        unlockProjectPage();
+      }
+      updateProjectVideos();
+    }
+
+    window.addEventListener("hashchange", syncProjectDetailFromHash);
+    window.addEventListener("popstate", syncProjectDetailFromHash);
+
+    document.querySelectorAll(".project-detail").forEach(function (detail) {
+      detail.addEventListener("click", function (event) {
+        if (event.target === detail) {
+          closeProjectDetail();
+        }
+      });
+    });
+
     document.addEventListener("keydown", function (event) {
-      var activeDetail = document.querySelector(".project-detail:target");
+      var activeDetail = document.querySelector(".project-detail.is-open");
       if (!activeDetail) {
         return;
       }
@@ -512,6 +659,9 @@ redirect_from:
         carousel.showNext();
       }
     });
+    if (window.location.hash && document.getElementById(window.location.hash.slice(1))) {
+      showProjectDetail(window.location.hash, false, false);
+    }
     updateProjectVideos();
   });
 </script>
