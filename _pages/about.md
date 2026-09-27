@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 I am a research assistant in the <a class="about-text-link" href="https://sixlab-eecs.com/">Sensing, Intelligence and eXperience Lab</a> at the <a class="about-text-link" href="https://umich.edu/">University of Michigan</a>, advised by <a class="about-text-link" href="https://www.junyizhu.com/"> Prof. Junyi Zhu</a>. 
-My research focuses on human-centered sensing systems that integrate multimodal physiological sensing with embedded systems, signal processing, and machine learning. I am particularly interested in developing unobtrusive and robust sensing technologies for digital health applications.
+My research focuses on human-centered sensing systems that integrate multimodal physiological sensing with embedded systems, signal processing, and machine learning. I am particularly interested in designing robust sensing systems that combine embedded hardware, signal processing, and machine learning for digital health applications.
 
 I received my M.S. in <a class="about-text-link" href="https://ece.engin.umich.edu/">Electrical and Computer Engineering</a> from the <a class="about-text-link" href="https://umich.edu/">University of Michigan, Ann Arbor</a>, and my B.E. in Measurement Control Technology and Instruments from <a class="about-text-link" href="https://eng.suda.edu.cn/">Soochow University</a>.
 
@@ -57,19 +57,33 @@ Research Interests
     </div>
   </article> -->
 
-  <!-- <article class="publication-card">
+  <article class="publication-card">
+    <div class="publication-card__thumb">
+      <img src="/images/publications/abreath.png" alt="ABreath publication image placeholder">
+    </div>
+    <div class="publication-card__body">
+      <p class="publication-card__venue">HumanSys 2026</p>
+      <h3 class="publication-card__title">ABreath: Bed-Frame-Mounted Vibration Sensing for Noise-Robust Abnormal Breathing Detection</h3>
+      <p class="publication-card__authors"><span class="publication-card__me">Shufeng Yin*</span>, Jiale Zhang*, Lingxiao Yang, Yi Rong, Linglong Qian, Pei Zhang, Junyi Zhu</p>
+      <div class="publication-card__actions">
+        <span class="publication-card__pill publication-card__pill--muted">Accepted</span>
+      </div>
+    </div>
+  </article>
+
+  <article class="publication-card">
     <div class="publication-card__thumb">
       <img src="/images/publications/sleepvibe.png" alt="Stylized active bed-frame vibration system for sleep-stage monitoring">
     </div>
     <div class="publication-card__body">
       <p class="publication-card__venue">IMWUT 2026</p>
       <h3 class="publication-card__title">SleepVibe: Sleep Stage Monitoring Through Active Bed Frame Vibration</h3>
-      <p class="publication-card__authors">Jiale Zhang, <span class="publication-card__me">Shufeng Yin*</span>, Lingxiao Yang*, Jisu Yim, Kaiyi Guo, Yuxuan Miao, Daniel Vena, Pei Zhang, Yiyue Luo, Junyi Zhu</p>
+      <p class="publication-card__authors">Jiale Zhang, <span class="publication-card__me">Shufeng Yin</span>, Lingxiao Yang, Jisu Yim, Kaiyi Guo, Yuxuan Miao, Daniel Vena, Pei Zhang, Yiyue Luo, Junyi Zhu</p>
       <div class="publication-card__actions">
-        <span class="publication-card__pill publication-card__pill--muted">Major Revision</span>
+        <span class="publication-card__pill publication-card__pill--muted">Accepted pending minor revisions</span>
       </div>
     </div>
-  </article> -->
+  </article>
 
   <article class="publication-card">
     <div class="publication-card__thumb">
