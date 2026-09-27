@@ -59,20 +59,6 @@ Research Interests
 
   <article class="publication-card">
     <div class="publication-card__thumb">
-      <img src="/images/publications/abreath.png" alt="ABreath publication image placeholder">
-    </div>
-    <div class="publication-card__body">
-      <p class="publication-card__venue">HumanSys 2026</p>
-      <h3 class="publication-card__title">ABreath: Bed-Frame-Mounted Vibration Sensing for Noise-Robust Abnormal Breathing Detection</h3>
-      <p class="publication-card__authors"><span class="publication-card__me">Shufeng Yin*</span>, Jiale Zhang*, Lingxiao Yang, Yi Rong, Linglong Qian, Pei Zhang, Junyi Zhu</p>
-      <div class="publication-card__actions">
-        <span class="publication-card__pill publication-card__pill--muted">Accepted</span>
-      </div>
-    </div>
-  </article>
-
-  <article class="publication-card">
-    <div class="publication-card__thumb">
       <img src="/images/publications/sleepvibe.png" alt="Stylized active bed-frame vibration system for sleep-stage monitoring">
     </div>
     <div class="publication-card__body">
@@ -81,6 +67,20 @@ Research Interests
       <p class="publication-card__authors">Jiale Zhang, <span class="publication-card__me">Shufeng Yin</span>, Lingxiao Yang, Jisu Yim, Kaiyi Guo, Yuxuan Miao, Daniel Vena, Pei Zhang, Yiyue Luo, Junyi Zhu</p>
       <div class="publication-card__actions">
         <span class="publication-card__pill publication-card__pill--muted">Accepted pending minor revisions</span>
+      </div>
+    </div>
+  </article>
+
+  <article class="publication-card">
+    <div class="publication-card__thumb">
+      <img src="/images/publications/abreath.png" alt="ABreath publication image placeholder">
+    </div>
+    <div class="publication-card__body">
+      <p class="publication-card__venue">HumanSys 2026</p>
+      <h3 class="publication-card__title">ABreath: Bed-Frame-Mounted Vibration Sensing for Noise-Robust Abnormal Breathing Detection</h3>
+      <p class="publication-card__authors"><span class="publication-card__me">Shufeng Yin*</span>, Jiale Zhang*, Lingxiao Yang, Yi Rong, Linglong Qian, Pei Zhang, Junyi Zhu</p>
+      <div class="publication-card__actions">
+        <span class="publication-card__pill publication-card__pill--muted">Accepted</span>
       </div>
     </div>
   </article>
