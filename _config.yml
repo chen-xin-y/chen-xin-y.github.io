@@ -192,6 +192,16 @@ exclude:
   - README
   - tmp
   - vendor
+  # Keep the Academic Pages template resources in the repository without
+  # publishing them to the live site.
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
+  - markdown_generator
+  - talkmap
 keep_files:
   - .git
   - .svn
@@ -222,21 +232,27 @@ kramdown:
 # These settings control the types of collections used by the template
 collections:
   teaching:
-    output: true
+    output: false
     permalink: /:collection/:path/
   publications:
-    output: true
+    output: false
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false
     permalink: /:collection/:path/
 
 
 # These settings control how pages and collections are included in the site
 defaults:
+  # Keep the Google verification file publicly accessible without advertising
+  # it as searchable content in sitemap.xml.
+  - scope:
+      path: "googlec0743d4cd4feaecc.html"
+    values:
+      sitemap: false
   # _posts
   - scope:
       path: ""
