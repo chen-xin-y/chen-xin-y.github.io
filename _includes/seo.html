@@ -26,6 +26,10 @@
 {% endif %}
 <meta name="description" content="{{ seo_description }}">
 
+{% if page.noindex == true %}
+  <meta name="robots" content="noindex, follow">
+{% endif %}
+
 {% assign seo_author = page.author | default: page.author[0] | default: site.author[0] %}
 {% if seo_author %}
   {% if seo_author.twitter %}

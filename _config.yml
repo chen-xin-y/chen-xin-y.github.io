@@ -247,6 +247,13 @@ collections:
 
 # These settings control how pages and collections are included in the site
 defaults:
+  # Keep every generated page and static file out of search by default. The
+  # homepage explicitly opts back in from its own front matter.
+  - scope:
+      path: ""
+    values:
+      noindex: true
+      sitemap: false
   # Keep the Google verification file publicly accessible without advertising
   # it as searchable content in sitemap.xml.
   - scope:

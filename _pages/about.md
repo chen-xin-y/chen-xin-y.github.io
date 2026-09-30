@@ -1,6 +1,8 @@
 ---
 permalink: /
 title: "About"
+noindex: false
+sitemap: true
 author_profile: true
 redirect_from:
   - /about/
