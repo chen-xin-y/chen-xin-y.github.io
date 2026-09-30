@@ -83,7 +83,9 @@ Research Interests
       <h3 class="publication-card__title">ABreath: Bed-Frame-Mounted Vibration Sensing for Noise-Robust Abnormal Breathing Detection</h3>
       <p class="publication-card__authors"><span class="publication-card__me">Shufeng Yin*</span>, Jiale Zhang*, Lingxiao Yang, Yi Rong, Linglong Qian, Pei Zhang, Junyi Zhu</p>
       <div class="publication-card__actions">
-        <span class="publication-card__pill publication-card__pill--muted">Accepted</span>
+        <span class="publication-card__pill publication-card__pill--muted">To appear</span>
+        <a class="publication-card__pill" href="/files/publications/2026_HumanSys_ABreath_Aug30.pdf" target="_blank" rel="nofollow noopener">PDF</a>
+        <a class="publication-card__pill" href="https://doi.org/10.1145/3842436.3843788" target="_blank" rel="noopener">ACM DL</a>
       </div>
     </div>
   </article>
