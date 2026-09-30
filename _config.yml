@@ -10,6 +10,7 @@
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Shufeng Yin's HomePage" # Update this with the title of your site'
+search_site_name         : "Shufeng Yin" # Preferred site name for search engines and link previews
 title_separator          : "-"
 name                     : &name "Shufeng Yin"
 description              : &description "Shufeng Yin's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page

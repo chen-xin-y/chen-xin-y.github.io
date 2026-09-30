@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: "About"
+seo_title: "Shufeng Yin"
 noindex: false
 sitemap: true
 author_profile: true
@@ -9,7 +10,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a research assistant in the <a class="about-text-link" href="https://sixlab-eecs.com/">Sensing, Intelligence and eXperience Lab</a> at the <a class="about-text-link" href="https://umich.edu/">University of Michigan</a>, advised by <a class="about-text-link" href="https://www.junyizhu.com/"> Prof. Junyi Zhu</a>. 
+I am a research assistant in the <a class="about-text-link" href="https://sixlab-eecs.com/">Sensing, Intelligence and eXperience Lab</a> at the <a class="about-text-link" href="https://umich.edu/">University of Michigan</a>, advised by <a class="about-text-link" href="https://www.junyizhu.com/"> Prof. Junyi Zhu</a>.
 My research focuses on human-centered sensing systems that integrate multimodal physiological sensing with embedded systems, signal processing, and machine learning. I am particularly interested in designing robust sensing systems that combine embedded hardware, signal processing, and machine learning for digital health applications.
 
 I received my M.S. in <a class="about-text-link" href="https://ece.engin.umich.edu/">Electrical and Computer Engineering</a> from the <a class="about-text-link" href="https://umich.edu/">University of Michigan, Ann Arbor</a>, and my B.E. in Measurement Control Technology and Instruments from <a class="about-text-link" href="https://eng.suda.edu.cn/">Soochow University</a>.
