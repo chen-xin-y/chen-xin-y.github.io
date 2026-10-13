@@ -10,7 +10,7 @@ redirect_from:
 <section class="project-gallery" id="projects">
   <a class="project-gallery__card" href="#eitboard">
     <div class="project-gallery__thumb">
-      <img src="/images/projects/EITBoard.png" alt="Stylized chest X-ray anomaly detection interface">
+      <img src="/images/projects/EITDevelopment.png" alt="Rendered electrical impedance tomography hardware boards from EIT V5 through Compact V4">
     </div>
     <div class="project-gallery__body">
       <p class="project-gallery__eyebrow">Hardware Design</p>
@@ -92,14 +92,14 @@ redirect_from:
   </a>
 </section>
 
-<section class="project-detail" id="eitboard" aria-label="EITBoard project details">
+<section class="project-detail" id="eitboard" aria-label="Electrical impedance tomography hardware development project details">
   <div class="project-detail__panel">
     <a class="project-detail__close project-detail__close--floating" href="#projects">Close</a>
     <div class="project-detail__media">
-      <div class="project-carousel" aria-label="EITBoard media gallery">
+      <div class="project-carousel" aria-label="Electrical impedance tomography hardware development media gallery">
         <div class="project-carousel__track">
           <div class="project-carousel__slide is-active">
-            <img src="/images/projects/EITBoard.png" alt="Media coming soon">
+            <img src="/images/projects/EITDevelopment.png" alt="Rendered electrical impedance tomography hardware boards from EIT V5 through Compact V4">
           </div>
         </div>
         <button class="project-carousel__control project-carousel__control--prev" type="button" aria-label="Previous media">&#8249;</button>
