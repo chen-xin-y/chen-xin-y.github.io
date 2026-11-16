@@ -79,11 +79,10 @@ Research Interests
       <img src="/images/publications/abreath.png" alt="ABreath publication image placeholder">
     </div>
     <div class="publication-card__body">
-      <p class="publication-card__venue">HumanSys 2026</p>
+      <p class="publication-card__venue publication-card__venue--with-award">HumanSys 2026 <span class="publication-card__award"><span aria-hidden="true">🏅</span> Best Paper Runner-Up</span></p>
       <h3 class="publication-card__title">ABreath: Bed-Frame-Mounted Vibration Sensing for Noise-Robust Abnormal Breathing Detection</h3>
       <p class="publication-card__authors"><span class="publication-card__me">Shufeng Yin*</span>, Jiale Zhang*, Lingxiao Yang, Yi Rong, Linglong Qian, Pei Zhang, Junyi Zhu</p>
       <div class="publication-card__actions">
-        <span class="publication-card__pill publication-card__pill--muted">Best Paper Runner-Up</span>
         <a class="publication-card__pill" href="/files/publications/2026_HumanSys_ABreath.pdf" target="_blank" rel="nofollow noopener">PDF</a>
         <a class="publication-card__pill" href="https://doi.org/10.1145/3842436.3843788" target="_blank" rel="noopener">ACM DL</a>
       </div>
@@ -100,6 +99,24 @@ Research Interests
       <p class="publication-card__authors">Junwen Si, Housen Zhu, <span class="publication-card__me">Shufeng Yin</span>, Zihan Yang, Peigeng Lai, Yuanhao Cheng, Di Wu</p>
       <div class="publication-card__actions">
         <a class="publication-card__pill" href="/files/publications/Research%20on%20Sound%20Source%20Location%20Based%20on%20Transient%20Double%20Time%20Series%20Trigger%20Method.pdf" target="_blank" rel="noopener">PDF</a>
+      </div>
+    </div>
+  </article>
+</section>
+
+<section class="publication-list" id="demos">
+  <h2 class="publication-list__heading">Demos</h2>
+
+  <article class="publication-card">
+    <div class="publication-card__thumb">
+      <img src="/images/publications/actiflow.png" alt="Active bed-frame vibration sensing system for respiratory airflow monitoring">
+    </div>
+    <div class="publication-card__body">
+      <p class="publication-card__venue publication-card__venue--with-award">UIST 2026 <span class="publication-card__award">People's Choice Best Demo Honorable Mention Award</span></p>
+      <h3 class="publication-card__title">Interactive Demonstration of Active Bed-Frame Vibration Sensing for Respiratory Airflow Monitoring</h3>
+      <p class="publication-card__authors">Jiale Zhang, <span class="publication-card__me">Shufeng Yin</span>, Lingxiao Yang, Daniel Vena, Yiyue Luo, Pei Zhang, Junyi Zhu</p>
+      <div class="publication-card__actions">
+        <a class="publication-card__pill" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=Gpku0HIAAAAJ&amp;citation_for_view=Gpku0HIAAAAJ:u-x6o8ySG0sC" target="_blank" rel="noopener">Google Scholar</a>
       </div>
     </div>
   </article>
