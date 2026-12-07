@@ -116,7 +116,8 @@ Research Interests
       <h3 class="publication-card__title">Interactive Demonstration of Active Bed-Frame Vibration Sensing for Respiratory Airflow Monitoring</h3>
       <p class="publication-card__authors">Jiale Zhang, <span class="publication-card__me">Shufeng Yin</span>, Lingxiao Yang, Daniel Vena, Yiyue Luo, Pei Zhang, Junyi Zhu</p>
       <div class="publication-card__actions">
-        <a class="publication-card__pill" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=Gpku0HIAAAAJ&amp;citation_for_view=Gpku0HIAAAAJ:u-x6o8ySG0sC" target="_blank" rel="noopener">Google Scholar</a>
+        <a class="publication-card__pill" href="/files/publications/2026_UIST_demo_Actiflow.pdf" target="_blank" rel="nofollow noopener">PDF</a>
+        <a class="publication-card__pill" href="https://dl.acm.org/doi/full/10.1145/3830397.3842486" target="_blank" rel="noopener">ACM DL</a>
       </div>
     </div>
   </article>
