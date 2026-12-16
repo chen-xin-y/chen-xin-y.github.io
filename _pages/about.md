@@ -66,10 +66,12 @@ Research Interests
     </div>
     <div class="publication-card__body">
       <p class="publication-card__venue">IMWUT 2026</p>
-      <h3 class="publication-card__title">SleepVibe: Sleep Stage Monitoring Through Active Bed Frame Vibration</h3>
+      <h3 class="publication-card__title">SleepVibe: Sleep Stage Monitoring Through Active Bed-Frame Vibration</h3>
       <p class="publication-card__authors">Jiale Zhang, <span class="publication-card__me">Shufeng Yin</span>, Lingxiao Yang, Jisu Yim, Kaiyi Guo, Yuxuan Miao, Daniel Vena, Pei Zhang, Yiyue Luo, Junyi Zhu</p>
       <div class="publication-card__actions">
-        <span class="publication-card__pill publication-card__pill--muted">Accepted pending minor revisions</span>
+        <a class="publication-card__pill" href="/files/publications/2026_IMWUT_SleepVibe.pdf" target="_blank" rel="nofollow noopener">PDF</a>
+        <a class="publication-card__pill" href="https://doi.org/10.1145/3857933" target="_blank" rel="noopener">ACM DL</a>
+        <a class="publication-card__pill" href="https://chen-xin-y.github.io/SleepVibe_Website/" target="_blank" rel="noopener">Website</a>
       </div>
     </div>
   </article>
